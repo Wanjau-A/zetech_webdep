@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Membership Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f9f9f9;
+        }
+        form {
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            max-width: 500px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        .radio-group label, .checkbox-group label {
+            display: inline;
+            font-weight: normal;
+            margin-right: 10px;
+        }
+        input[type="text"], input[type="email"], input[type="tel"], select, textarea {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+        textarea {
+            resize: vertical;
+        }
+        .required::after {
+            content: " *";
+            color: red;
+        }
+        .buttons {
+            margin-top: 20px;
+        }
+        button {
+            padding: 10px 15px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        button[type="submit"] {
+            background-color: #0056b3;
+            color: white;
+            margin-right: 10px;
+        }
+        button[type="reset"] {
+            background-color: #6c757d;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Library Membership Application</h2>
+    
+    <form action="#" method="POST">
+        
+        <!-- Full Name -->
+        <div class="form-group">
+            <label for="fullName" class="required">Full Name</label>
+            <input type="text" id="fullName" name="fullName" required aria-required="true">
+        </div>
+
+        <!-- Email Address -->
+        <div class="form-group">
+            <label for="email" class="required">Email Address</label>
+            <input type="email" id="email" name="email" required aria-required="true">
+        </div>
+
+        <!-- Phone Number -->
+        <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone">
+        </div>
+
+        <!-- Membership Type -->
+        <div class="form-group radio-group">
+            <label class="required">Membership Type</label><br>
+            <input type="radio" id="student" name="membershipType" value="Student" required>
+            <label distribution="inline" for="student">Student</label>
+            
+            <input type="radio" id="staff" name="membershipType" value="Staff">
+            <label for="staff">Staff</label>
+            
+            <input type="radio" id="public" name="membershipType" value="Public">
+            <label for="public">Public</label>
+        </div>
+
+        <!-- Preferred Genres -->
+        <div class="form-group checkbox-group">
+            <label>Preferred Genres</label><br>
+            <input type="checkbox" id="fiction" name="genres" value="Fiction">
+            <label for="fiction">Fiction</label>
+            
+            <input type="checkbox" id="science" name="genres" value="Science">
+            <label for="science">Science</label>
+            
+            <input type="checkbox" id="history" name="genres" value="History">
+            <label for="history">History</label>
+        </div>
+
+        <!-- Country Dropdown -->
+        <div class="form-group">
+            <label for="country">Country</label>
+            <select id="country" name="country">
+                <option value="">-- Select a Country --</option>
+                <option value="US">United States</option>
+                <option value="CA">Canada</option>
+                <option value="UK">United Kingdom</option>
+                <option value="AU">Australia</option>
+                <option value="OTHER">Other</option>
+            </select>
+        </div>
+
+        <!-- Comments Textarea -->
+        <div class="form-group">
+            <label for="comments">Comments</label>
+            <textarea id="comments" name="comments" rows="4"></textarea>
+        </div>
+
+        <!-- Form Action Buttons -->
+        <div class="buttons">
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+        </div>
+
+    </form>
+
+</body>
+</html>
